@@ -10,7 +10,8 @@ AI & Data Analytics Professional
 
   
 <b> Database Management Projects: </b>
-1. 
+
+1. https://github.com/palani-sys/Healthcare-Insights-Engine-
 
   
 <h2> 🤳 Connect with me:</h2>
