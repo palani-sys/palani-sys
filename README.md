@@ -7,7 +7,10 @@ AI & Data Analytics Professional
  1. https://github.com/palani-sys/Locana-Startup
   
  <b> LLM Projects: </b>
+
   
+<b> Database Management Projects: </b>
+1. 
 
   
 <h2> 🤳 Connect with me:</h2>
