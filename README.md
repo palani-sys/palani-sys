@@ -13,6 +13,13 @@ AI & Data Analytics Professional
 
 1. https://github.com/palani-sys/Healthcare-Insights-Engine-
 
+
+<h2> 🛠️ Technologies Used </h2>
+- 💻 Python
+- 🌐 HTML & CSS
+- ⚡ JavaScript
+
+
   
 <h2> 🤳 Connect with me:</h2>
 
