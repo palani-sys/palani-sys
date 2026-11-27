@@ -15,10 +15,13 @@ AI & Data Analytics Professional
 
 
 <h2> 🛠️ Technologies Used </h2>
-- 💻 Python
-- 🌐 HTML & CSS
-- ⚡ JavaScript
-
+🗄️ SQL – Database Management
+📊 R – Statistical Analysis
+🐍 Python – Data Analysis & Programming
+🔗 TabPy – Python Integration with Tableau
+📈 Tableau – Data Visualization
+⚡ Power BI – Business Intelligence
+📉 Qlik – Data Analytics
 
   
 <h2> 🤳 Connect with me:</h2>
