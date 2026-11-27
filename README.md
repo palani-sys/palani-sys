@@ -16,7 +16,7 @@ AI & Data Analytics Professional
 
  <b> Agentic AI Projects: </b>
 
- 1. 
+ 1. https://github.com/palani-sys/Agentic-AI-Health-Care-Plan-Model
 
 <h2> 🛠️ Technologies Used </h2>
 🗄️ SQL – Database Management
