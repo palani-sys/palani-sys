@@ -14,6 +14,9 @@ AI & Data Analytics Professional
 
 1. https://github.com/palani-sys/Healthcare-Insights-Engine-
 
+ <b> Agentic AI Projects: </b>
+
+ 1. 
 
 <h2> 🛠️ Technologies Used </h2>
 🗄️ SQL – Database Management
