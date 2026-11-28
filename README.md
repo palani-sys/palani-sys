@@ -8,6 +8,7 @@ AI & Data Analytics Professional
   
  <b> LLM Projects: </b>
  1. https://github.com/palani-sys/MercyFirst-Health-System-Hospital-Readmission-Risk-Prediction-Project
+ 2. https://github.com/palani-sys/Financial-Complaint-Classification
 
   
 <b> Database Management Projects: </b>
